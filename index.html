@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HeatUp — Real People. Real Moments.</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">🔥 HeatUp</div>
+      <div class="slogan" id="slogan">Real People. Real Moments.</div>
+    </div>
+    <div class="controls-right">
+      <select id="lang" aria-label="language"></select>
+      <button id="btn-perm" class="btn small">Notify</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-left">
+        <h1 id="hero-title">Find your match, your vibe, or your next big idea — across Europe.</h1>
+        <div class="filters">
+          <label>Mode
+            <select id="mode">
+              <option value="casual">Casual</option>
+              <option value="events">Events</option>
+              <option value="short_term">Short-term</option>
+              <option value="long_term">Long-term</option>
+              <option value="collab">Collaborations</option>
+              <option value="services">Services</option>
+            </select>
+          </label>
+
+          <label>Range
+            <select id="range">
+              <option value="nearby">Nearby (<=50 km)</option>
+              <option value="country">Country</option>
+              <option value="europe">Europe</option>
+              <option value="custom">Custom (km)</option>
+            </select>
+          </label>
+
+          <label id="custom-range-label" style="display:none">Km:
+            <input id="custom-range" type="number" min="1" max="5000" value="200" />
+          </label>
+
+          <button id="btn-scan" class="btn primary">Scan Nearby</button>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div id="map" style="height:360px;border-radius:12px;overflow:hidden"></div>
+      </div>
+    </section>
+
+    <section class="list">
+      <h3 id="nearby-title">Nearby Matches / Services</h3>
+      <ul id="matches"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <small id="footer-note">Prototype demo. For testing only. Best served via HTTPS.</small>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="lang.json" type="application/json"></script>
+  <script src="app_v2.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+{
+  "en": {
+    "slogan": "Real People. Real Moments.",
+    "hero_title": "Find your match, your vibe, or your next big idea \u2014 across Europe.",
+    "nearby_title": "Nearby Matches / Services",
+    "btn_scan": "Scan Nearby",
+    "notify": "Enable Notifications"
+  },
+  "ro": {
+    "slogan": "Oameni reali. Conexiuni reale.",
+    "hero_title": "G\u0103se\u0219te-\u021bi potrivirea, vibra\u021bia sau urm\u0103toarea mare idee \u2014 \u00een toat\u0103 Europa.",
+    "nearby_title": "Potriviri / Servicii din apropiere",
+    "btn_scan": "Scanare",
+    "notify": "Activeaz\u0103 notific\u0103ri"
+  },
+  "fr": {
+    "slogan": "Des personnes r\u00e9elles. Des moments r\u00e9els.",
+    "hero_title": "Trouvez votre match, votre vibe, ou votre prochaine grande id\u00e9e \u2014 \u00e0 travers l'Europe.",
+    "nearby_title": "Correspondances / Services \u00e0 proximit\u00e9",
+    "btn_scan": "Scanner",
+    "notify": "Activer notifications"
+  },
+  "de": {
+    "slogan": "Echte Menschen. Echte Momente.",
+    "hero_title": "Finde dein Match, deine Stimmung oder deine n\u00e4chste gro\u00dfe Idee \u2014 in ganz Europa.",
+    "nearby_title": "Nahe Matches / Dienste",
+    "btn_scan": "Scannen",
+    "notify": "Benachrichtigungen"
+  },
+  "it": {
+    "slogan": "Persone reali. Momenti reali.",
+    "hero_title": "Trova la tua corrispondenza, il tuo vibe, o la tua prossima grande idea \u2014 in tutta Europa.",
+    "nearby_title": "Match / Servizi vicini",
+    "btn_scan": "Scansiona",
+    "notify": "Attiva notifiche"
+  },
+  "es": {
+    "slogan": "Personas reales. Momentos reales.",
+    "hero_title": "Encuentra tu match, tu vibra, o tu pr\u00f3xima gran idea \u2014 por toda Europa.",
+    "nearby_title": "Matches / Servicios cercanos",
+    "btn_scan": "Escanear",
+    "notify": "Activar notificaciones"
+  }
+}
